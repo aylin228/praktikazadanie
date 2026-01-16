@@ -1,0 +1,2 @@
+# praktikazadanie
+pisimisisi
